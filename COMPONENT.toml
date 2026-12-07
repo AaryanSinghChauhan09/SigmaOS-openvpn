@@ -3,3 +3,9 @@ name = "SigmaOS-openvpn"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS integration component"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-networkmanager-openvpn"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-networkmanager-openvpn (working implementation); repo archived (reversible via unarchive)."
