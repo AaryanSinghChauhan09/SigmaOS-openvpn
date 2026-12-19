@@ -1,6 +1,6 @@
 ---
 name: sigmaos-openvpn-maintenance
-description: Maintain SigmaOS-openvpn (component): SigmaOS integration component
+description: "Maintain SigmaOS-openvpn (component): SigmaOS integration component"
 ---
 
 # SigmaOS-openvpn Maintenance & Parity Skill
