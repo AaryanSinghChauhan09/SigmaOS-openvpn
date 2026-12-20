@@ -1,6 +1,6 @@
 # SigmaOS-openvpn
 
-SigmaOS integration component
+SigmaOS OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library.
 
 ## Overview
 
