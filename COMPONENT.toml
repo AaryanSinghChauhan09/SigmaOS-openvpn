@@ -2,7 +2,7 @@
 name = "SigmaOS-openvpn"
 kind = "component"
 version = "0.1.0"
-description = "SigmaOS integration component"
+description = "SigmaOS OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library"
 
 [consolidation]
 status = "consolidated"
