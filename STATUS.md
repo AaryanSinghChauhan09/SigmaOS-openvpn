@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration component
+- **Description:** SigmaOS OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-openvpn` · Version `0.1.0` · Kind `component` · Category `Applications`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
