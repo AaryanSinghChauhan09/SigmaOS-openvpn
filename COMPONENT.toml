@@ -9,3 +9,6 @@ status = "consolidated"
 into = "SigmaOS-networkmanager-openvpn"
 date = "2026-12-07"
 note = "Thin scaffold/placeholder consolidated into SigmaOS-networkmanager-openvpn (working implementation); repo archived (reversible via unarchive)."
+
+[maturity]
+status = "implemented"
