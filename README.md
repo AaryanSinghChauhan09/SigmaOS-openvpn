@@ -1,27 +1,37 @@
 # SigmaOS-openvpn
 
-SigmaOS integration component.
+> SigmaOS OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library
 
-## Features
+Manages OpenVPN tunnels for SigmaOS: connect/disconnect, profile and key
+management, status reporting.
 
-- Configuration management
-- Tool integration
+## Details
+
+- **Kind:** binary + library (`SigmaOS-openvpn`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml` (`status: consolidated`)
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-openvpn <connect|connect-file|disconnect|status|version>
+sigmaos-openvpn profiles / keys
+sigmaos-openvpn --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-wireguard](https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard)
+- [SigmaOS-tailscale](https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale)
+- [SigmaOS-vpn](https://github.com/AaryanSinghChauhan09/SigmaOS-vpn) —
+  fleet VPN skill domain
