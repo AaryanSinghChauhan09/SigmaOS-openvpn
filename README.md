@@ -33,5 +33,5 @@ sigmaos-openvpn --help
 
 - [SigmaOS-wireguard](https://github.com/AaryanSinghChauhan09/SigmaOS-wireguard)
 - [SigmaOS-tailscale](https://github.com/AaryanSinghChauhan09/SigmaOS-tailscale)
-- [SigmaOS-vpn](https://github.com/AaryanSinghChauhan09/SigmaOS-vpn) —
+- [SigmaOS-vpn-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-vpn-manager) —
   fleet VPN skill domain
