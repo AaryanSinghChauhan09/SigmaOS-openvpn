@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-openvpn
-- **Description:** SigmaOS OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library
+- **Description:** OpenVPN CLI — thin front-end over the `SigmaOS-openvpn` library
 - **Implementation:** Rust — 2 source file(s), ~352 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add Kali Linux benchmarks to parity skill (2026-12-24)
+- **Working tree:** 4 uncommitted change(s)
 
 ## Connection status
 
